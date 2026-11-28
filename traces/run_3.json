@@ -1,0 +1,64 @@
+{
+    "timestamp": "2026-11-28T20:34:06.695786+00:00",
+    "user_request": "Find tourist attractions in Prague and list their prices.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "search_attractions",
+            "arguments": {
+                "destination": "Prague"
+            },
+            "result": {
+                "success": true,
+                "destination": "Prague",
+                "total_found": 5,
+                "attractions": [
+                    {
+                        "name": "Charles Bridge",
+                        "category": "sightseeing",
+                        "price": 0.0,
+                        "currency": "EUR",
+                        "duration_hours": 1,
+                        "description": "Walk across Prague's famous historic bridge."
+                    },
+                    {
+                        "name": "Old Town Square",
+                        "category": "culture",
+                        "price": 0.0,
+                        "currency": "EUR",
+                        "duration_hours": 2,
+                        "description": "Discover the historic square and Astronomical Clock."
+                    },
+                    {
+                        "name": "Petřín Tower",
+                        "category": "sightseeing",
+                        "price": 8.0,
+                        "currency": "EUR",
+                        "duration_hours": 2,
+                        "description": "Enjoy panoramic views of Prague."
+                    },
+                    {
+                        "name": "National Museum",
+                        "category": "museum",
+                        "price": 12.0,
+                        "currency": "EUR",
+                        "duration_hours": 2,
+                        "description": "Visit exhibitions about Czech history and culture."
+                    },
+                    {
+                        "name": "Prague Castle",
+                        "category": "history",
+                        "price": 18.0,
+                        "currency": "EUR",
+                        "duration_hours": 3,
+                        "description": "Explore the historic Prague Castle complex."
+                    }
+                ],
+                "source": "mock",
+                "is_real_data": false
+            }
+        }
+    ],
+    "final_response": "Here are some tourist attractions in Prague, along with their simulated prices (note: this is mock data):\n\n* **Charles Bridge**\n  * Description: Walk across Prague's famous historic bridge.\n  * Category: Sightseeing\n  * Price: €0 (Free)\n\n* **Old Town Square**\n  * Description: Discover the historic square and Astronomical Clock.\n  * Category: Culture\n  * Price: €0 (Free)\n\n* **Petřín Tower**\n  * Description: Enjoy panoramic views of Prague.\n  * Category: Sightseeing\n  * Price: €8\n\n* **National Museum**\n  * Description: Visit exhibitions about Czech history and culture.\n  * Category: Museum\n  * Price: €12\n\n* **Prague Castle**\n  * Description: Explore the historic Prague Castle complex.\n  * Category: History\n  * Price: €18\n\n*(Note: All data provided above is simulated/mock data.)*"
+}

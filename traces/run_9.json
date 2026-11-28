@@ -1,0 +1,21 @@
+{
+    "timestamp": "2026-11-28T20:41:17.520768+00:00",
+    "user_request": "Get the weather forecast for Tokyo from 2026-12-10 to 2026-12-12.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "get_weather",
+            "arguments": {
+                "start_date": "2026-12-10",
+                "end_date": "2026-12-12",
+                "destination": "Tokyo"
+            },
+            "result": {
+                "success": false,
+                "error": "No mock weather data available for Tokyo."
+            }
+        }
+    ],
+    "final_response": "I'm sorry, but mock weather data is currently unavailable for Tokyo."
+}

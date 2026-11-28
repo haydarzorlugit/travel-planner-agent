@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:42.072881+00:00",
+    "user_request": "--------------------------------------------------",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "Hello! I am your Travel Planner Agent, here to help you design your next trip. \n\nPlease let me know your travel plans, including:\n- **Origin and Destination** (e.g., New York to Paris)\n- **Travel Dates** (departure and return)\n- **Budget** or any specific preferences you have (e.g., interests, hotel style, pace of travel)\n\nOnce you share your details, I can look up simulated flights, accommodations, weather, attractions, and build a daily itinerary for you!"
+}

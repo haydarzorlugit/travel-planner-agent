@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:49:38.467928+00:00",
+    "user_request": "Find flights to Paris and compare prices.",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "To help you find and compare flights to Paris, I need a few more details:\n\n1. **Where are you departing from?** (Origin city or airport code)\n2. **When do you plan to travel?** (Departure date and return date)\n\nOnce you provide those details, I can search for simulated flight offers for your trip!"
+}

@@ -1,0 +1,35 @@
+{
+    "timestamp": "2026-11-28T20:45:58.649054+00:00",
+    "user_request": "Find museums in Prague and show their prices.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "search_attractions",
+            "arguments": {
+                "destination": "Prague",
+                "interests": [
+                    "museum"
+                ]
+            },
+            "result": {
+                "success": true,
+                "destination": "Prague",
+                "total_found": 1,
+                "attractions": [
+                    {
+                        "name": "National Museum",
+                        "category": "museum",
+                        "price": 12.0,
+                        "currency": "EUR",
+                        "duration_hours": 2,
+                        "description": "Visit exhibitions about Czech history and culture."
+                    }
+                ],
+                "source": "mock",
+                "is_real_data": false
+            }
+        }
+    ],
+    "final_response": "Here are the museums found in Prague, along with their admission prices:\n\n* **National Museum** (Category: museum)\n  * **Description:** Visit exhibitions about Czech history and culture.\n  * **Price:** €12 per person\n\n*Please note: This information is based on simulated (mock) data for demonstration purposes.* \n\nLet me know if you would like me to check flights, hotels, or plan an itinerary for a trip to Prague!"
+}

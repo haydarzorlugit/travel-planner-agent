@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:44.256000+00:00",
+    "user_request": "To help you find and compare hotels in Paris, could you please provide your check-in and check-out dates (in YYYY-MM-DD format)?",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "To help you find and compare the best hotels in Paris, I would be happy to search for options once you provide your check-in and check-out dates (in `YYYY-MM-DD` format). \n\nPlease also let me know if you have any preferences regarding your budget, hotel amenities, or the neighborhood you'd like to stay in!"
+}

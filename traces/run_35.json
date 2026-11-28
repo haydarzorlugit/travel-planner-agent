@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:41.278039+00:00",
+    "user_request": "Planning your trip...",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "Hello! I'm your Travel Planner Agent, ready to help you plan your next adventure. \n\nTo get started, could you please share a few details about your trip?\n1. **Origin and Destination:** Where are you traveling from and where do you want to go?\n2. **Dates:** When are you planning to depart and return?\n3. **Budget and Preferences:** Do you have a specific budget, preferred pace (e.g., relaxed, moderate, fast), or any specific interests (e.g., history, food, outdoors)?\n\nOnce you let me know, I can check simulated flights, hotels, weather, attractions, and help build a daily itinerary for you!"
+}

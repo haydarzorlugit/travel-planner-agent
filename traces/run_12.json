@@ -1,0 +1,43 @@
+{
+    "timestamp": "2026-11-28T20:42:06.654976+00:00",
+    "user_request": "Find flights from Prague to Paris departing on 2026-12-10 and returning on 2026-12-15. Compare the available options and prices.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "search_flights",
+            "arguments": {
+                "departure_date": "2026-12-10",
+                "destination": "Paris",
+                "origin": "Prague",
+                "return_date": "2026-12-15"
+            },
+            "result": {
+                "success": true,
+                "origin": "Prague",
+                "destination": "Paris",
+                "departure_date": "2026-12-10",
+                "return_date": "2026-12-15",
+                "flights": [
+                    {
+                        "airline": "Air France",
+                        "price": 145.0,
+                        "currency": "EUR",
+                        "duration": "1h 50m",
+                        "stops": 0
+                    },
+                    {
+                        "airline": "Ryanair",
+                        "price": 65.0,
+                        "currency": "EUR",
+                        "duration": "1h 45m",
+                        "stops": 0
+                    }
+                ],
+                "source": "mock",
+                "is_real_price": false
+            }
+        }
+    ],
+    "final_response": "Here are the available flight options from Prague to Paris for your trip from **2026-12-10** to **2026-12-15** (note: this is simulated/mock data):\n\n1. **Ryanair**\n   * **Price:** €65\n   * **Duration:** 1h 45m\n   * **Stops:** Direct\n\n2. **Air France**\n   * **Price:** €145\n   * **Duration:** 1h 50m\n   * **Stops:** Direct\n\n### Comparison:\n* **Cheapest Option:** Ryanair is the most budget-friendly choice at €65 for a direct flight.\n* **Full-Service Option:** Air France offers a direct flight with standard amenities for €145.\n\nPlease note that no bookings have been made. Let me know if you would like to check hotels, weather, or attractions for Paris during these dates!"
+}

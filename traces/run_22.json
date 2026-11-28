@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:31.067940+00:00",
+    "user_request": "> Find hotels in Paris and compare their prices.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [],
+    "final_response": "To search for hotels in Paris and compare their prices, I need a few more details from you. \n\nCould you please provide:\n1. Your **check-in date** (in YYYY-MM-DD format)\n2. Your **check-out date** (in YYYY-MM-DD format)\n\n*(Note: Once provided, I will retrieve simulated pricing and accommodation details for you.)*"
+}

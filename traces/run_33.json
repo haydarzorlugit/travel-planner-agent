@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:39.460937+00:00",
+    "user_request": "C:\\Users\\praga\\PycharmProjects\\travel-planner-agent\\traces\\run_20.jsonWhat would you like to plan?",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "I would love to help you plan your next trip! \n\nTo get started, please let me know a few details about what you have in mind:\n1. **Destination:** Where would you like to go?\n2. **Dates:** When do you want to travel (departure and return dates)?\n3. **Origin:** Where are you flying from?\n4. **Preferences:** What is your budget, and what kind of activities or pace do you prefer (e.g., relaxing, fast-paced, family-friendly, historical, outdoor)?\n\nOnce you share these details, I can search for simulated flight and hotel options, check the weather, explore attractions, and put together a customized daily itinerary for you!"
+}

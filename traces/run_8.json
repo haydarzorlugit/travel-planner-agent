@@ -1,0 +1,43 @@
+{
+    "timestamp": "2026-11-28T20:40:49.441990+00:00",
+    "user_request": "Get the weather forecast for Prague from 2026-12-10 to 2026-12-12.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "get_weather",
+            "arguments": {
+                "end_date": "2026-12-12",
+                "destination": "Prague",
+                "start_date": "2026-12-10"
+            },
+            "result": {
+                "success": true,
+                "destination": "Prague",
+                "forecast": [
+                    {
+                        "date": "2026-12-10",
+                        "condition": "Partly cloudy",
+                        "temperature": 7,
+                        "rain_probability": 20
+                    },
+                    {
+                        "date": "2026-12-11",
+                        "condition": "Partly cloudy",
+                        "temperature": 7,
+                        "rain_probability": 20
+                    },
+                    {
+                        "date": "2026-12-12",
+                        "condition": "Partly cloudy",
+                        "temperature": 7,
+                        "rain_probability": 20
+                    }
+                ],
+                "source": "mock",
+                "is_real_forecast": false
+            }
+        }
+    ],
+    "final_response": "Here is the weather forecast for Prague from December 10, 2026, to December 12, 2026:\n\n* **December 10, 2026**: Partly cloudy, 7°C, with a 20% chance of rain.\n* **December 11, 2026**: Partly cloudy, 7°C, with a 20% chance of rain.\n* **December 12, 2026**: Partly cloudy, 7°C, with a 20% chance of rain.\n\n*(Please note: This information is based on simulated/mock data.)*"
+}

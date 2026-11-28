@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:46.868213+00:00",
+    "user_request": "Tool calls: 0",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "Hello! I am your AI Travel Planner Agent. I can help you plan your next trip by checking flights, hotels, weather, attractions, and creating a custom daily itinerary. \n\nTo get started, please let me know:\n1. **Where** you would like to go (and your departure city).\n2. Your planned **travel dates** (start and end dates).\n3. Any specific **preferences** (such as interests, pace of travel, or budget).\n\nHow can I help you plan your trip today?"
+}

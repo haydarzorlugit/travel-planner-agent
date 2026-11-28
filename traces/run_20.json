@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:23.526400+00:00",
+    "user_request": "Find hotels in Paris and compare their prices.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [],
+    "final_response": "To help you find and compare hotels in Paris, could you please provide your check-in and check-out dates (in YYYY-MM-DD format)?"
+}

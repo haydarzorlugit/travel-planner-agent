@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:44.915524+00:00",
+    "user_request": "EXECUTION DETAILS",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "Hello! It looks like your message might have been cut off or you sent a system header (\"EXECUTION DETAILS\") without a travel request. \n\nCould you please let me know where you would like to go, your travel dates, departure city, budget, and any preferences you have? Once you share those details, I'll be happy to help you plan your trip!"
+}

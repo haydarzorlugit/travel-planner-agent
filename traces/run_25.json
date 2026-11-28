@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:33.530254+00:00",
+    "user_request": "TRAVEL PLANNER RESPONSE",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "Hello! I am your Travel Planner Agent. I can help you plan your next trip, check simulated weather, search for flights and hotels, find attractions, and create a daily itinerary.\n\nTo get started, could you please share a few details about your trip?\n1. **Departure city and destination** (e.g., New York to Paris)\n2. **Travel dates** (start date and return date)\n3. **Your budget or preferences** (e.g., family-friendly, luxury, budget, interests like museums or beaches)\n\n*(Please note: All flight, hotel, weather, and attraction data provided by my tools are simulated/mock data, and no actual bookings will be made.)*"
+}

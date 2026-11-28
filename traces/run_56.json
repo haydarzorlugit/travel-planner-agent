@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:55:37.664564+00:00",
+    "user_request": "--------------------------------------------------",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "Hello! I am your Travel Planner Agent. I can help you plan your next trip, check simulated weather, search for flights and hotels, find attractions based on your interests, and create a daily itinerary. \n\nPlease let me know where you would like to go, your travel dates, departure city, budget, and any specific preferences you have!"
+}

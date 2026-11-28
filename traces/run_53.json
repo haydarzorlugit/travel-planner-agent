@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:55:33.620261+00:00",
+    "user_request": "What would you like to plan?",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "Hello! I would love to help you plan your next trip. \n\nWhere would you like to go, what are your travel dates, and what is your starting location? Feel free to share any preferences you have regarding your budget, activities, or pace of travel!"
+}

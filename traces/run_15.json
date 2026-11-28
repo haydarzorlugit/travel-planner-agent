@@ -1,0 +1,81 @@
+{
+    "timestamp": "2026-11-28T20:44:35.405519+00:00",
+    "user_request": "Find museums in Prague and show their prices.",
+    "success": true,
+    "iterations": 3,
+    "tool_calls": [
+        {
+            "tool": "search_attractions",
+            "arguments": {
+                "destination": "Prague",
+                "interests": [
+                    "museums"
+                ]
+            },
+            "result": {
+                "success": true,
+                "destination": "Prague",
+                "total_found": 0,
+                "attractions": [],
+                "source": "mock",
+                "is_real_data": false
+            }
+        },
+        {
+            "tool": "search_attractions",
+            "arguments": {
+                "destination": "Prague"
+            },
+            "result": {
+                "success": true,
+                "destination": "Prague",
+                "total_found": 5,
+                "attractions": [
+                    {
+                        "name": "Charles Bridge",
+                        "category": "sightseeing",
+                        "price": 0.0,
+                        "currency": "EUR",
+                        "duration_hours": 1,
+                        "description": "Walk across Prague's famous historic bridge."
+                    },
+                    {
+                        "name": "Old Town Square",
+                        "category": "culture",
+                        "price": 0.0,
+                        "currency": "EUR",
+                        "duration_hours": 2,
+                        "description": "Discover the historic square and Astronomical Clock."
+                    },
+                    {
+                        "name": "Petřín Tower",
+                        "category": "sightseeing",
+                        "price": 8.0,
+                        "currency": "EUR",
+                        "duration_hours": 2,
+                        "description": "Enjoy panoramic views of Prague."
+                    },
+                    {
+                        "name": "National Museum",
+                        "category": "museum",
+                        "price": 12.0,
+                        "currency": "EUR",
+                        "duration_hours": 2,
+                        "description": "Visit exhibitions about Czech history and culture."
+                    },
+                    {
+                        "name": "Prague Castle",
+                        "category": "history",
+                        "price": 18.0,
+                        "currency": "EUR",
+                        "duration_hours": 3,
+                        "description": "Explore the historic Prague Castle complex."
+                    }
+                ],
+                "source": "mock",
+                "is_real_data": false
+            }
+        }
+    ],
+    "final_response": "Based on the available (simulated/mock) data for Prague, here is the museum found along with its price:\n\n* **National Museum**\n  * **Category:** Museum\n  * **Description:** Discover exhibitions about Czech history and culture.\n  * **Price:** €12\n  * **Duration:** ~2 hours\n\n*(Note: All data provided is simulated mock data.)* \n\nIf you would like to explore other attractions or plan a full itinerary for Prague, just let me know!"
+}

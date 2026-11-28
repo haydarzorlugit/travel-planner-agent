@@ -1,0 +1,41 @@
+{
+    "timestamp": "2026-11-28T20:46:26.492971+00:00",
+    "user_request": "Find free attractions in Prague and show their prices.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "search_attractions",
+            "arguments": {
+                "destination": "Prague",
+                "max_price": 0
+            },
+            "result": {
+                "success": true,
+                "destination": "Prague",
+                "total_found": 2,
+                "attractions": [
+                    {
+                        "name": "Charles Bridge",
+                        "category": "sightseeing",
+                        "price": 0.0,
+                        "currency": "EUR",
+                        "duration_hours": 1,
+                        "description": "Walk across Prague's famous historic bridge."
+                    },
+                    {
+                        "name": "Old Town Square",
+                        "category": "culture",
+                        "price": 0.0,
+                        "currency": "EUR",
+                        "duration_hours": 2,
+                        "description": "Discover the historic square and Astronomical Clock."
+                    }
+                ],
+                "source": "mock",
+                "is_real_data": false
+            }
+        }
+    ],
+    "final_response": "Here are some free attractions in Prague, based on simulated (mock) data:\n\n* **Charles Bridge**\n  * **Category:** Sightseeing\n  * **Description:** Walk across Prague's famous historic bridge.\n  * **Duration:** 1 hour\n  * **Price:** 0 EUR (Free)\n\n* **Old Town Square**\n  * **Category:** Culture\n  * **Description:** Discover the historic square and Astronomical Clock.\n  * **Duration:** 2 hours\n  * **Price:** 0 EUR (Free)\n\n*Please note that this information is simulated (mock data).*"
+}

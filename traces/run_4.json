@@ -1,0 +1,46 @@
+{
+    "timestamp": "2026-11-28T20:34:43.007638+00:00",
+    "user_request": "Find hotels in Paris and compare their prices.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "search_hotels",
+            "arguments": {
+                "destination": "Paris",
+                "check_in": "2025-06-01",
+                "check_out": "2025-06-05"
+            },
+            "result": {
+                "success": true,
+                "destination": "Paris",
+                "check_in": "2025-06-01",
+                "check_out": "2025-06-05",
+                "nights": 4,
+                "hotels": [
+                    {
+                        "name": "Hotel Paris Central",
+                        "price_per_night": 110.0,
+                        "currency": "EUR",
+                        "rating": 4.3,
+                        "location": "City Center",
+                        "nights": 4,
+                        "total_price": 440.0
+                    },
+                    {
+                        "name": "Le Grand Paris",
+                        "price_per_night": 160.0,
+                        "currency": "EUR",
+                        "rating": 4.8,
+                        "location": "Near Eiffel Tower",
+                        "nights": 4,
+                        "total_price": 640.0
+                    }
+                ],
+                "source": "mock",
+                "is_real_price": false
+            }
+        }
+    ],
+    "final_response": "Here is a comparison of hotels in **Paris** for a stay from **June 1, 2025, to June 5, 2025** (4 nights). \n\n*Please note that this is simulated (mock) data:*\n\n* **Hotel Paris Central**\n  * **Location:** City Center\n  * **Rating:** 4.3 / 5\n  * **Price:** €110 per night\n  * **Total Price (4 nights):** €440\n\n* **Le Grand Paris**\n  * **Location:** Near Eiffel Tower\n  * **Rating:** 4.8 / 5\n  * **Price:** €160 per night\n  * **Total Price (4 nights):** €640\n\n*(Note: No actual bookings have been made.)* \n\nWould you like to check flights or activities for this trip as well?"
+}

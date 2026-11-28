@@ -1,0 +1,8 @@
+{
+    "timestamp": "2026-11-28T20:48:36.556731+00:00",
+    "user_request": "==================================================",
+    "success": true,
+    "iterations": 1,
+    "tool_calls": [],
+    "final_response": "Hello! I am your AI Travel Planner Agent. It looks like your message was empty or cut off. \n\nPlease let me know how I can help you plan your next trip! For example, you can tell me:\n- Where you would like to go\n- Your departure and return dates\n- Your origin city\n- Your budget or any specific interests (e.g., museums, outdoors, food)\n\nWhenever you're ready, just share the details and I'll help you search for flights, hotels, weather, and build a customized itinerary! *(Note: All travel data and pricing provided will be simulated/mock data.)*"
+}

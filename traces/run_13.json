@@ -1,0 +1,22 @@
+{
+    "timestamp": "2026-11-28T20:42:27.276514+00:00",
+    "user_request": "Find flights from Prague to Tokyo departing on 2026-12-10 and returning on 2026-12-15. Compare available options.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "search_flights",
+            "arguments": {
+                "destination": "Tokyo",
+                "return_date": "2026-12-15",
+                "origin": "Prague",
+                "departure_date": "2026-12-10"
+            },
+            "result": {
+                "success": false,
+                "error": "No flight data available for Prague to Tokyo."
+            }
+        }
+    ],
+    "final_response": "I searched for flights from Prague to Tokyo departing on 2026-12-10 and returning on 2026-12-15 using our simulated flight search tool, but unfortunately, flight data is currently unavailable for this route. \n\nPlease note that all flight information and search tools are simulated. If you'd like to try a different route or dates (for example, flights to another destination or from a major hub like Vienna or Frankfurt), please let me know and I'll be happy to help you search!"
+}

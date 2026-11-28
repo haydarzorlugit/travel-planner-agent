@@ -1,0 +1,46 @@
+{
+    "timestamp": "2026-11-28T20:40:07.215709+00:00",
+    "user_request": "Find hotels in Paris from 2026-12-10 to 2026-12-13 and compare their prices.",
+    "success": true,
+    "iterations": 2,
+    "tool_calls": [
+        {
+            "tool": "search_hotels",
+            "arguments": {
+                "check_in": "2026-12-10",
+                "destination": "Paris",
+                "check_out": "2026-12-13"
+            },
+            "result": {
+                "success": true,
+                "destination": "Paris",
+                "check_in": "2026-12-10",
+                "check_out": "2026-12-13",
+                "nights": 3,
+                "hotels": [
+                    {
+                        "name": "Hotel Paris Central",
+                        "price_per_night": 110.0,
+                        "currency": "EUR",
+                        "rating": 4.3,
+                        "location": "City Center",
+                        "nights": 3,
+                        "total_price": 330.0
+                    },
+                    {
+                        "name": "Le Grand Paris",
+                        "price_per_night": 160.0,
+                        "currency": "EUR",
+                        "rating": 4.8,
+                        "location": "Near Eiffel Tower",
+                        "nights": 3,
+                        "total_price": 480.0
+                    }
+                ],
+                "source": "mock",
+                "is_real_price": false
+            }
+        }
+    ],
+    "final_response": "Here are the simulated (mock) hotel options and price comparisons in Paris from **2026-12-10** to **2026-12-13** (3 nights):\n\n1. **Hotel Paris Central**\n   * **Location:** City Center\n   * **Rating:** 4.3 / 5\n   * **Price per night:** €110\n   * **Total Price:** **€330**\n\n2. **Le Grand Paris**\n   * **Location:** Near Eiffel Tower\n   * **Rating:** 4.8 / 5\n   * **Price per night:** €160\n   * **Total Price:** **€480**\n\n*(Note: All data provided above is simulated mock data. No actual bookings have been made.)* \n\nWould you like to explore flights, attractions, or a daily itinerary for Paris as well?"
+}
